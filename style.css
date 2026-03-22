@@ -1,0 +1,143 @@
+/* ===== BODY ===== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f7f5f2;
+  color: #333;
+  margin: 40px;
+  line-height: 1.7;
+}
+
+/* ===== HEADER ===== */
+.header {
+  text-align: center;
+  background-color: #e6d5c3;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #5a3e2b;
+}
+
+.tagline {
+  color: #6f4a2f;
+}
+
+/* ===== NAVIGATION ===== */
+.nav {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-block;
+  background-color: #8b5e3c;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  margin: 6px;
+}
+
+.btn:hover {
+  background-color: #6f4a2f;
+}
+
+/* ===== SECTION (CARD STYLE) ===== */
+.section {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-bottom: 30px;
+  border: 1px solid #e0d6cc;
+  border-radius: 6px;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+  color: #8b5e3c;
+  margin-bottom: 12px;
+}
+
+h3 {
+  color: #5a3e2b;
+}
+
+/* ===== TEXT ===== */
+p {
+  margin-bottom: 12px;
+}
+
+/* ===== LISTS ===== */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #d2b49c;
+  color: #333;
+}
+
+/* ===== FORM ===== */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #8b5e3c;
+  outline: none;
+}
+
+/* ===== FORM BUTTON ===== */
+button {
+  background-color: #8b5e3c;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+}
+
+button:hover {
+  background-color: #6f4a2f;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  background-color: #e6d5c3;
+}
+
+img {
+  width: px;
+  height: px;
+  border-radius: 50%;
+  display: block;
+  margin: 10px auto;
+}
+
+.section img {
+  width: 250px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+}
